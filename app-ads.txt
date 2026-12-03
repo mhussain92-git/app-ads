@@ -52,3 +52,7 @@ google.com, pub-3046673828489318, DIRECT, f08c47fec0942fa0
 # Flappy Clash
 # Google Admob
 google.com, pub-3046673828489318, DIRECT, f08c47fec0942fa0
+
+# Society Builder: Match & Build
+# Google Admob
+google.com, pub-3046673828489318, DIRECT, f08c47fec0942fa0
